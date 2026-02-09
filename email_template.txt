@@ -1,0 +1,17 @@
+Subject: New Delete Request - {{user_name}} has submitted a delete request
+
+Dear Admin,
+
+A new delete request has been submitted:
+
+Submitted by: {{user_name}}
+Contact Email: {{user_email}}
+User ID to Delete: {{user_id}}
+Reason for Deletion: {{reason}}
+Request Type: {{request_type}}
+Timestamp: {{timestamp}}
+
+Please review this request and take appropriate action.
+
+Best regards,
+Delete Request System
